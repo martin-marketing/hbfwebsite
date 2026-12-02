@@ -12,6 +12,66 @@
       "permanent": false
     },
     {
+      "source": "/working/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/working",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/working/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/working",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/the-office-life/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/the-office-life",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/the-office-life/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/the-office-life",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/now-open-new-belleville-office/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/now-open-new-belleville-office",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/now-open-new-belleville-office/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/now-open-new-belleville-office",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
       "source": "/sitemap_index.xml",
       "destination": "/sitemap-index.xml",
       "permanent": true
