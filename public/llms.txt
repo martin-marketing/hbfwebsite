@@ -1,44 +1,54 @@
 # Heidi Blondin Financial
 
-- Heidi Blondin Financial is a financial services firm based in Kingston, Ontario, offering financial planning, life and living benefits insurance, mutual funds, socially responsible investing, and client education workshops. The firm serves professional families, women, and individuals navigating key life transitions. Content produced for this firm must comply with Investia Financial Services Inc. regulatory and compliance requirements.
+> Heidi Blondin Financial is an independent financial planning and insurance firm in Kingston, Ontario, founded in 2013 by Heidi Blondin, CFP®, EPC. The firm is female founded and led. Its focus is retirement income planning, estate planning and insurance for individuals and families in Ontario.
 
-- Heidi Blondin Financial is led by founder Heidi Blondin, BA, CFP®, EPC (Certified Financial Planner® and Elder Planning Counsellor). Heidi's approach centres on financial education and empowerment: helping clients understand their options so they can make informed decisions. Mutual funds and investments are provided through Investia Financial Services Inc. All marketing content is subject to Investia compliance review prior to publication.
+Heidi Blondin has worked in financial services since 2007. Her focus is retirement income planning: helping people turn their pensions, CPP, OAS, RRSPs and savings into a steady income they can count on. That includes the decisions people struggle with most, like when to take CPP, how to draw down a RRIF without overpaying tax, and whether to keep a pension or take the commuted value.
 
-## Services
+Estate planning is part of the comprehensive planning the firm offers. For non-registered savings, segregated funds can help money transition smoothly and quickly to the people and causes a client cares about. Segregated funds are investment contracts held by insurance companies. The proceeds can be passed directly to named beneficiaries outside the estate, which may reduce probate costs and keep the transfer private. Some contracts also offer death benefit guarantees and potential creditor protection.
 
-- [Financial Planning](https://heidiblondin.com/what-is-a-financial-planner/): One-on-one holistic planning to align money with life goals, retirement, and major transitions.
-- [Life Insurance and Living Benefits](https://heidiblondin.com/life-insurance-isnt-something-set-forget/): Guidance on term and permanent life insurance, critical illness, and disability coverage for individuals and families.
-- [Socially Responsible Investing](https://heidiblondin.com/socially-responsible-investing/): Investment approach focused on ESG (Environmental, Social, and Governance) principles.
-- [Retirement Income Planning](https://heidiblondin.com/much-need-save-retirement/): Strategies for building and drawing on retirement income, including CPP timing, RRSP/RRIF, and TFSA.
-- [Legacy and Estate Planning](https://heidiblondin.com/resources/): Guidance on wills, powers of attorney, beneficiary designations, and executor preparation.
+The firm also helps families protect what they've built with life, critical illness and disability insurance. It is contracted with 17 Canadian insurance companies, so it can compare the market and recommend protection that suits each client's needs and budget.
 
-## Savings and Investment Accounts
+Every plan starts with the client's whole picture. There's no one answer that fits everyone, so the firm looks at all the moving parts before recommending anything.
 
-- [Tax-Free Savings Account (TFSA)](https://heidiblondin.com/tax-free-savings-account/): How TFSAs work, contribution rules, and tax-free growth strategies.
-- [TFSA and RRIF Legislative Updates](https://heidiblondin.com/proposed-changes-tfsa-limits-minimum-rif-withdrawal-rates/): Insights on changes to TFSA limits and minimum RRIF withdrawal rates.
-- [Retirement Savings Strategies](https://heidiblondin.com/much-need-save-retirement/): RRSP vs. TFSA, retirement income sequencing, and saving timelines.
-- [Savings Strategies](https://heidiblondin.com/savings-strategies/): General savings frameworks for different life stages.
+Mutual funds, approved exempt market products and/or exchange traded funds are offered through Investia Financial Services Inc.
 
+## Retirement income planning
 
-## Resources
+- [Retirement Income Planning](https://heidiblondin.com/retirement-income-planning/): How the firm helps people approaching retirement turn pensions, CPP, OAS, RRSPs and savings into steady income.
+- [CPP at 60, 65 or 70: How to Decide When to Start](https://heidiblondin.com/cpp-at-60-65-or-70/): Retirement Transition Series, Part 1. What each CPP start age pays and what to weigh before applying.
+- [Replacing Your Paycheque: Where Retirement Income Comes From](https://heidiblondin.com/replacing-your-paycheque-retirement-income/): Retirement Transition Series, Part 2. How one paycheque becomes several income sources in retirement, and how to close a gap.
+- [Old Age Security Simplified](https://heidiblondin.com/maximize-your-oas-benefits-old-age-security-simplified/): How OAS works, the increase for deferring to 70, and the income-based clawback.
+- [Registered Retirement Savings Plans (RRSP)](https://heidiblondin.com/financial-services/registered-retirement-savings-plans/): Saving for retirement with an RRSP and converting it to income.
 
-- [Client Resources](https://heidiblondin.com/resources/): Financial planning tools, checklists, and educational videos including legacy planning guides.
-- [Blog](https://heidiblondin.com/blog/): Articles on retirement planning, insurance, TFSA, budgeting, and financial literacy.
+## Estate planning and executors
 
-## Blog: Key Articles
+- [Estate Planning](https://heidiblondin.com/financial-services/estate-planning/): Wills, powers of attorney, beneficiary designations and passing wealth on efficiently.
+- [Segregated Funds](https://heidiblondin.com/financial-services/segregated-fund/): How segregated fund contracts can pass non-registered savings to named beneficiaries outside the estate.
+- [Executor Essentials: Navigating Your Responsibilities with Confidence](https://heidiblondin.com/executor-essentials-navigating-responsibilities/): What an executor (estate trustee in Ontario) does, from locating the will to distributing the estate.
 
-- [How Much Do I Need to Save for Retirement?](https://heidiblondin.com/much-need-save-retirement/): Retirement savings questions answered, including RRSP vs. TFSA strategy and CPP timing.
-- [Baby Steps to Protect Your Family](https://heidiblondin.com/baby-steps-protect-family/): Introduction to life insurance and family financial protection.
-- [Life Insurance Isn't Set It and Forget It](https://heidiblondin.com/life-insurance-isnt-something-set-forget/): Why insurance policies need regular review as life circumstances change.
-- [Mortgage Protection: Not the Best Option](https://heidiblondin.com/mortgage-protection-not-best-option/): Why bank mortgage insurance is often inferior to personally owned life insurance.
-- [Budgeting Can Be Fun](https://heidiblondin.com/budgeting-can-fun/): Practical, approachable budgeting guidance.
-- [Gift Ideas for Children and Grandchildren](https://heidiblondin.com/gift-ideas-children-grandchildren/): Financial gifts and savings strategies for the next generation.
+## Insurance
 
-## Team
+- [Insurance](https://heidiblondin.com/financial-services/insurance/): Life, critical illness, disability, health and dental, and travel coverage, compared across 17 Canadian insurance companies.
+- [Life Insurance](https://heidiblondin.com/financial-services/life-insurance/): Term and permanent life insurance for individuals and families.
+- [Life Insurance FAQs](https://heidiblondin.com/financial-services/life-insurance/faqs/): Answers to common life insurance questions.
+- [Critical Illness Insurance](https://heidiblondin.com/financial-services/critical-illness-insurance/): A lump-sum benefit if you're diagnosed with a covered illness.
+- [Disability Insurance](https://heidiblondin.com/financial-services/disability-insurance/): Income protection if illness or injury keeps you from working.
+- [Request an Insurance Quote](https://heidiblondin.com/financial-services/insurance-quote/): Request a life or living benefits insurance quote.
+- [Mortgage Insurance vs. Life Insurance: What You Need to Know](https://heidiblondin.com/mortgage-insurance-vs-life-insurance-what-you-need-to-know/): Why personally owned life insurance is usually more flexible than mortgage insurance from a lender.
+- [Critical Illness Insurance and Your Retirement Savings](https://heidiblondin.com/critical-illness-retirement-protection/): How critical illness coverage can protect retirement savings from the cost of a serious illness.
 
-- [Heidi Blondin, BA, CFP®, EPC](https://heidiblondin.com/about/): Founder and lead advisor. Certified Financial Planner® and Elder Planning Counsellor with a focus on financial education, women's financial empowerment, and holistic planning.
-- [Heidi's Team](https://heidiblondin.com/about/): Heidi's team is here to help with financial planning and supporting client care and planning services.
+## Investments
 
-## Compliance Notice
+- [Investments](https://heidiblondin.com/financial-services/investments/): RRSPs, TFSAs, FHSAs, RESPs, group plans and segregated funds.
+- [Tax-Free Savings Accounts (TFSA)](https://heidiblondin.com/financial-services/tax-free-savings-accounts/): How TFSAs work and where they fit in a plan.
 
-- Heidi Blondin Financial operates under Investia Financial Services Inc. (a member of iA Financial Group). All investment and insurance content is subject to Investia compliance review. Marketing materials must not contain unsubstantiated performance claims, must clearly label any hypothetical illustrations, and must fairly present product risks. Content referencing specific financial products or investment returns requires appropriate disclaimers.
+## About the firm
+
+- [Heidi Blondin, CFP®, EPC](https://heidiblondin.com/heidi/): Founder. Certified Financial Planner® and Elder Planning Counsellor, focused on retirement income planning.
+- [About Heidi Blondin Financial](https://heidiblondin.com/about/): The team and the firm's approach.
+- [Contact](https://heidiblondin.com/contact/): Contact the Kingston, Ontario office.
+
+## Optional
+
+- [Blog](https://heidiblondin.com/blog/): Articles on retirement, insurance, estate planning and savings.
+- [Resources](https://heidiblondin.com/resources/): Planning tools, checklists and videos.
