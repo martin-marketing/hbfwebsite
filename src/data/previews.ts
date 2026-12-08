@@ -19,4 +19,17 @@ export interface PreviewPost {
   published_at: string;
 }
 
-export const previews: PreviewPost[] = [];
+export const previews: PreviewPost[] = [
+  {
+    // Update to the live 2014 article (stays live as-is until approved).
+    slug: 'taking-tfsa-limit',
+    title: 'Taking your TFSA to the Limit',
+    author: 'Heidi Blondin',
+    excerpt: 'The TFSA limit for 2027 is $7,500. Here is every year\'s limit since 2009, and how withdrawals add back to your room.',
+    category: 'Saving Money',
+    cover_image: '/wp-content/uploads/taking-tfsa-limit-2027.jpg',
+    tags: ['TFSA', 'limit', 'Savings', 'Financial Planning'],
+    meta_desc: 'The TFSA limit for 2027 is $7,500, bringing total room to $116,500 since 2009. See every year\'s TFSA limit and how withdrawals add back room.',
+    published_at: '2014-10-16T18:51:52+00:00',
+  },
+];

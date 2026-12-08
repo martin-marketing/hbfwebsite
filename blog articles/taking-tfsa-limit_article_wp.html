@@ -1,0 +1,239 @@
+<!-- Heidi Blondin Financial : Taking your TFSA to the Limit (updated for 2027) -->
+
+<style>
+  .hbf-article {
+    --plum: #593d58;
+    --plum-light: #7a5679;
+    --plum-pale: #f0eaf0;
+    --plum-tint: #e0d5e0;
+    --sage: #a2a47d;
+    --sage-light: #b8ba98;
+    --sage-pale: #f4f5ee;
+    --sage-tint: #e8e9da;
+    --gray: #666666;
+    --gray-light: #999;
+    --gray-pale: #f7f7f7;
+    --white: #ffffff;
+  }
+
+  .hbf-article .article-eyebrow {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--plum);
+    background: var(--plum-pale);
+    padding: 6px 14px;
+    border-radius: 50px;
+    margin-bottom: 18px;
+  }
+
+  .hbf-article .section-rule {
+    border: none;
+    border-top: 2px solid var(--plum-tint);
+    margin: 52px 0;
+    position: relative;
+  }
+  .hbf-article .section-rule::after {
+    content: '◆';
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    background: var(--white);
+    color: var(--sage);
+    padding: 0 12px;
+    font-size: 11px;
+  }
+
+  .hbf-callout {
+    background: linear-gradient(135deg, #593d58 0%, #7a5577 100%);
+    border-radius: 14px;
+    padding: 24px 26px;
+    margin: 28px 0;
+    color: white;
+  }
+  .hbf-callout strong.callout-label {
+    display: block; font-size: 14px; font-weight: 700;
+    color: white; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;
+  }
+  .hbf-callout p { color: #f1e8f0; margin: 0 0 12px; font-size: 18px; line-height: 1.7; }
+  .hbf-callout p:last-child { margin-bottom: 0; }
+  .hbf-callout p em { color: white; font-style: normal; font-weight: 600; }
+  .hbf-callout .callout-note { font-size: 14px; color: #e0d0df; }
+
+  .hbf-article .ci-callout {
+    margin: 28px 0;
+    background: var(--sage-pale);
+    border: 1.5px solid var(--sage-tint);
+    border-radius: 12px;
+    padding: 24px 26px;
+  }
+  .hbf-article .ci-callout .ci-label {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #7a7d5e;
+    margin-bottom: 10px;
+  }
+  .hbf-article .ci-callout p { margin-bottom: 0; font-size: 18px; line-height: 1.7; }
+
+  .hbf-article .strategy-line {
+    margin: 28px 0;
+    padding: 18px 24px;
+    border-left: 3px solid var(--plum);
+    background: var(--plum-pale);
+    border-radius: 0 10px 10px 0;
+    font-weight: 500;
+    color: var(--plum);
+    line-height: 1.6;
+  }
+
+  .hbf-table-wrap { overflow-x: auto; margin: 24px 0 10px; border-radius: 12px; box-shadow: 0 2px 16px rgba(89,61,88,0.09); }
+  .hbf-table { width: 100%; border-collapse: collapse; font-size: 16.5px; font-variant-numeric: tabular-nums; }
+  .hbf-table thead tr { background: #593d58; color: white; }
+  .hbf-table thead th { padding: 13px 18px; text-align: left; font-weight: 700; font-size: 14px; letter-spacing: 0.04em; }
+  .hbf-table thead th.num, .hbf-table td.num { text-align: right; }
+  .hbf-table tbody tr:nth-child(even) { background: #faf7fa; }
+  .hbf-table tbody tr:nth-child(odd) { background: #ffffff; }
+  .hbf-table tbody td { padding: 10px 18px; border-bottom: 1px solid #ede5ec; }
+  .hbf-table tbody td:first-child { font-weight: 600; color: #593d58; }
+  .hbf-table tbody tr.is-current { background: #eef0e3; }
+  .hbf-table tbody tr.is-current td { font-weight: 700; color: #3f2b3e; border-bottom: none; }
+  .hbf-table .tag-new {
+    display: inline-block; margin-left: 8px; padding: 2px 9px; border-radius: 50px;
+    background: var(--sage); color: white; font-size: 12px; font-weight: 700;
+    letter-spacing: 0.06em; text-transform: uppercase; vertical-align: 2px;
+  }
+  .hbf-article .table-note { font-size: 14px; color: var(--gray); line-height: 1.6; margin: 0 0 24px; }
+
+  .hbf-tip {
+    background: #f5f0f5;
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin: 24px 0;
+    border-left: 3px solid #593d58;
+  }
+  .hbf-tip p { margin: 0; color: #593d58; font-weight: 600; font-size: 18px; line-height: 1.7; }
+
+  .hbf-article .cta-block {
+    margin-top: 48px;
+    background: var(--plum);
+    border-radius: 14px;
+    padding: 36px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .hbf-article .cta-text { flex: 1; min-width: 200px; }
+  .hbf-article .cta-text p { font-size: 18px; color: rgba(255,255,255,0.85); margin-bottom: 0; line-height: 1.7; }
+  .hbf-article .cta-text p strong { color: var(--white); display: block; font-size: 21px; font-weight: 700; margin-bottom: 6px; line-height: 1.4; }
+  .hbf-article .cta-btn {
+    display: inline-block; background: var(--sage); color: var(--white);
+    text-decoration: none; font-size: 17px; font-weight: 600;
+    padding: 14px 28px; border-radius: 9px; letter-spacing: 0.03em;
+    white-space: nowrap; flex-shrink: 0;
+  }
+  .hbf-article .cta-btn:hover { color: var(--white); }
+  @media (max-width: 680px) {
+    .hbf-article .cta-block { padding: 28px 24px; }
+  }
+
+  .hbf-article .article-sources { font-size: 14px; color: var(--gray); margin-top: 28px; }
+  .hbf-article .article-sources a { color: var(--plum); }
+
+  .hbf-featured-image { margin-top: 36px; border-radius: 18px; overflow: hidden; line-height: 0; }
+  .hbf-featured-image img { width: 100%; height: auto; display: block; border-radius: 18px; }
+</style>
+
+<div class="hbf-article">
+
+  <span class="article-eyebrow">Updated for 2027</span>
+
+  <p>If you have never made contributions to your Tax Free Savings Account (TFSA), you would have a 2026 limit of $109,000. In 2027, the limit will be increased by $7,500 to total $116,500. These totals assume you were 18 or older and living in Canada in 2009, the year the TFSA began.</p>
+
+  <div class="hbf-callout">
+    <strong class="callout-label">New for 2027: $7,500</strong>
+    <p>The annual TFSA dollar limit rises to <em>$7,500 on January 1, 2027</em>, up from $7,000 in 2024, 2025 and 2026. It is added to any unused room you already have.</p>
+  </div>
+
+  <p>The TFSA is a great vehicle that was introduced in 2009 to help Canadians save for short and long term goals. All deposits into a TFSA grow tax free and can be invested in a wide range of investment products (i.e. mutual funds, savings accounts and segregated funds).</p>
+
+  <hr class="section-rule">
+
+  <h2>TFSA limits by year, 2009 to 2027</h2>
+
+  <p>The annual limit has changed several times since 2009. Here is every year's limit, and the total room you would have if you have been eligible since the start and have never contributed.</p>
+
+  <div class="hbf-table-wrap">
+    <table class="hbf-table">
+      <thead>
+        <tr>
+          <th scope="col">Year</th>
+          <th scope="col" class="num">Annual limit</th>
+          <th scope="col" class="num">Total room since 2009</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>2009</td><td class="num">$5,000</td><td class="num">$5,000</td></tr>
+        <tr><td>2010</td><td class="num">$5,000</td><td class="num">$10,000</td></tr>
+        <tr><td>2011</td><td class="num">$5,000</td><td class="num">$15,000</td></tr>
+        <tr><td>2012</td><td class="num">$5,000</td><td class="num">$20,000</td></tr>
+        <tr><td>2013</td><td class="num">$5,500</td><td class="num">$25,500</td></tr>
+        <tr><td>2014</td><td class="num">$5,500</td><td class="num">$31,000</td></tr>
+        <tr><td>2015</td><td class="num">$10,000</td><td class="num">$41,000</td></tr>
+        <tr><td>2016</td><td class="num">$5,500</td><td class="num">$46,500</td></tr>
+        <tr><td>2017</td><td class="num">$5,500</td><td class="num">$52,000</td></tr>
+        <tr><td>2018</td><td class="num">$5,500</td><td class="num">$57,500</td></tr>
+        <tr><td>2019</td><td class="num">$6,000</td><td class="num">$63,500</td></tr>
+        <tr><td>2020</td><td class="num">$6,000</td><td class="num">$69,500</td></tr>
+        <tr><td>2021</td><td class="num">$6,000</td><td class="num">$75,500</td></tr>
+        <tr><td>2022</td><td class="num">$6,000</td><td class="num">$81,500</td></tr>
+        <tr><td>2023</td><td class="num">$6,500</td><td class="num">$88,000</td></tr>
+        <tr><td>2024</td><td class="num">$7,000</td><td class="num">$95,000</td></tr>
+        <tr><td>2025</td><td class="num">$7,000</td><td class="num">$102,000</td></tr>
+        <tr><td>2026</td><td class="num">$7,000</td><td class="num">$109,000</td></tr>
+        <tr class="is-current"><td>2027 <span class="tag-new">New</span></td><td class="num">$7,500</td><td class="num">$116,500</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="table-note">Total room assumes you were 18 or older and a resident of Canada in 2009 and have never contributed. If you turned 18 after 2009, your room starts building in the year you turned 18. Source: Canada Revenue Agency.</p>
+
+  <hr class="section-rule">
+
+  <h2>Withdrawals and your contribution room</h2>
+
+  <p>Canadians should manage their contribution limits carefully, as there are significant penalties for over-contributing. If you have a growing TFSA account and you make a withdrawal this year, you can replace the full value of your withdrawal in the following calendar year plus the annual addition to the contribution limit. Here is a formula to help you figure out your contribution room for next year:</p>
+
+  <p class="strategy-line">Unused TFSA contribution room to date + Total withdrawal made in this year + next year's TFSA additional room = TFSA contribution room at the beginning of next year</p>
+
+  <div class="ci-callout">
+    <div class="ci-label">Hypothetical illustration</div>
+    <p>Here is an example to clarify this formula. If you have a maxed out TFSA with $109,000 in contributions plus $21,000 in growth, and you decide to withdraw the full account value of $130,000 in 2026, you will have $130,000 in room in 2027 plus the annual limit increase of $7,500. Making your total contribution limit $137,500. If the value of your TFSA drops and you withdraw the full value, your contribution room falls accordingly.</p>
+  </div>
+  <p class="table-note">Figures are for illustration only. Investment growth is not guaranteed, and actual results will differ.</p>
+
+  <div class="hbf-tip">
+    <p>💡 The TFSA room shown in your CRA account is only updated once a year, in the spring, with the previous year's transactions. Check your own records for this year's deposits and withdrawals before you contribute.</p>
+  </div>
+
+  <p>TFSAs are ideal for saving for a new home, an emergency fund, retirement or even Christmas.</p>
+
+  <!-- ── CTA ── -->
+  <div class="cta-block">
+    <div class="cta-text">
+      <p><strong>Is it time you took advantage of this great savings vehicle to accelerate your financial success?</strong>We can help you confirm your contribution room and see where a TFSA fits in your overall plan.</p>
+    </div>
+    <a href="/contact" class="cta-btn">Book a consultation →</a>
+  </div>
+
+  <p class="article-sources">Sources: <a href="https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html" target="_blank" rel="noopener noreferrer">TFSA dollar limits, Canada Revenue Agency</a>; <a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/calculate-room.html" target="_blank" rel="noopener noreferrer">Calculate your TFSA contribution room, Canada Revenue Agency</a></p>
+
+  <div class="hbf-featured-image">
+    <img src="/wp-content/uploads/taking-tfsa-limit-2027.jpg" alt="A couple at their kitchen table on a snowy winter morning, adding money to a glass savings jar" />
+  </div>
+
+</div><!-- .hbf-article -->
