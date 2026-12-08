@@ -12,6 +12,66 @@
       "permanent": false
     },
     {
+      "source": "/diane/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/diane",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/diane/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/diane",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/welcome-back-diane/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/welcome-back-diane",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/welcome-back-diane/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/welcome-back-diane",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/hiring/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/hiring",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hiring/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hiring",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
       "source": "/working/",
       "destination": "/about/",
       "permanent": true
