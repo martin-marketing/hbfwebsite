@@ -143,6 +143,9 @@
   .prose-hbf figure {
     @apply my-6;
   }
+  .prose-hbf .hbf-caption {
+    @apply font-sans text-[15px] text-brand-ink/70 mt-3;
+  }
   .prose-hbf .hbf-embed {
     @apply my-6 rounded-sm overflow-hidden;
     aspect-ratio: 16 / 9;
