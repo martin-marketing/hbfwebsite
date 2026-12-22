@@ -13,6 +13,8 @@ Replaces (both stay live until launch, then redirect here):
 1. heidiblondin.com/taking-tfsa-limit/ "Taking your TFSA to the Limit" (October 2014)
 2. heidiblondin.com/tax-free-savings-account/ "TFSA limit for 2019 released" (November 2018)
 
+> **Published 2026-12-22** at heidiblondin.com/tax-free-savings-account/ (not /tfsa-limit/ as planned below), using the wording Investia approved that day (NVCSR-1353764). That wording includes Heidi's "since 2009" residency change, made after this package was written. The other older TFSA posts were deleted and redirect to it; see `CONTENT-CHANGELOG.md`.
+
 ## A. Where the copy comes from
 
 From "Taking your TFSA to the Limit" (2014), figures updated:

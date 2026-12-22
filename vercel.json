@@ -292,6 +292,66 @@
       "permanent": true
     },
     {
+      "source": "/taking-tfsa-limit/",
+      "destination": "/tax-free-savings-account/",
+      "permanent": true
+    },
+    {
+      "source": "/taking-tfsa-limit",
+      "destination": "/tax-free-savings-account/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/taking-tfsa-limit/",
+      "destination": "/tax-free-savings-account/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/taking-tfsa-limit",
+      "destination": "/tax-free-savings-account/",
+      "permanent": true
+    },
+    {
+      "source": "/2015-tax-free-savings-account-tips/",
+      "destination": "/tax-free-savings-account/",
+      "permanent": true
+    },
+    {
+      "source": "/2015-tax-free-savings-account-tips",
+      "destination": "/tax-free-savings-account/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2015-tax-free-savings-account-tips/",
+      "destination": "/tax-free-savings-account/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2015-tax-free-savings-account-tips",
+      "destination": "/tax-free-savings-account/",
+      "permanent": true
+    },
+    {
+      "source": "/proposed-changes-tfsa-limits-minimum-rif-withdrawal-rates/",
+      "destination": "/tax-free-savings-account/",
+      "permanent": true
+    },
+    {
+      "source": "/proposed-changes-tfsa-limits-minimum-rif-withdrawal-rates",
+      "destination": "/tax-free-savings-account/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/proposed-changes-tfsa-limits-minimum-rif-withdrawal-rates/",
+      "destination": "/tax-free-savings-account/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/proposed-changes-tfsa-limits-minimum-rif-withdrawal-rates",
+      "destination": "/tax-free-savings-account/",
+      "permanent": true
+    },
+    {
       "source": "/heidi3/",
       "destination": "/heidi/",
       "permanent": true
