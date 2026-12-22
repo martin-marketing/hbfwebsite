@@ -20,16 +20,17 @@ for(const slug of slugs){
   if(error||!row){console.error(`SKIP ${slug}: ${error?.message??'not found'}`);continue;}
   let body = row.body||'';
   const found=[];
-  // Replace the shortcode, unwrapping a <p> that contains only the shortcode.
-  const next = body.replace(
-    /(?:<p>\s*)?\[embed\]\s*(\S+?)\s*\[\/embed\](?:\s*<\/p>)?/g,
-    (whole, url) => {
-      const id = videoId(url);
-      if(!id){ found.push(`UNPARSED ${url}`); return whole; }
-      found.push(id);
-      return `<div class="hbf-embed"><iframe src="https://www.youtube.com/embed/${id}" title="${row.title.replace(/"/g,'&quot;')}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>`;
-    }
-  );
+  const embed = (whole, url) => {
+    const id = videoId(url);
+    if(!id){ found.push(`UNPARSED ${url}`); return whole; }
+    found.push(id);
+    return `<div class="hbf-embed"><iframe src="https://www.youtube.com/embed/${id}" title="${row.title.replace(/"/g,'&quot;')}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>`;
+  };
+  const next = body
+    // [embed] shortcode, unwrapping a <p> that contains only the shortcode.
+    .replace(/(?:<p>\s*)?\[embed\]\s*(\S+?)\s*\[\/embed\](?:\s*<\/p>)?/g, embed)
+    // WordPress block-editor YouTube figure, which holds only a bare URL.
+    .replace(/<figure class="[^"]*wp-block-embed-youtube[^"]*">\s*<div class="wp-block-embed__wrapper">\s*(\S+?)\s*<\/div>\s*<\/figure>/g, embed);
   if(next===body){console.log(`${slug}: no change`);continue;}
   console.log(`${slug}: ${found.join(', ')}  (${body.length} -> ${next.length} chars)`);
   if(dry) continue;
