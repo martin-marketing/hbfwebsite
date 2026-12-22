@@ -1,6 +1,16 @@
 {
   "redirects": [
     {
+      "source": "/privacy-policy/",
+      "destination": "https://ia.ca/privacy-policy",
+      "permanent": false
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "https://ia.ca/privacy-policy",
+      "permanent": false
+    },
+    {
       "source": "/preview/:path*",
       "has": [
         {
