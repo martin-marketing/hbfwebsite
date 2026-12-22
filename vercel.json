@@ -272,6 +272,26 @@
       "permanent": true
     },
     {
+      "source": "/women-wealth-workshops/",
+      "destination": "/women-wealth-get-drivers-seat/",
+      "permanent": true
+    },
+    {
+      "source": "/women-wealth-workshops",
+      "destination": "/women-wealth-get-drivers-seat/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/women-wealth-workshops/",
+      "destination": "/women-wealth-get-drivers-seat/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/women-wealth-workshops",
+      "destination": "/women-wealth-get-drivers-seat/",
+      "permanent": true
+    },
+    {
       "source": "/heidi3/",
       "destination": "/heidi/",
       "permanent": true
