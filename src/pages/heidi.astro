@@ -114,7 +114,33 @@ const personSchema = {
 
       </div>
 
-      <!-- Heidi's personal photos go here, as a 3-up strip — same pattern as /angela/ and /joanne/. -->
+      <!-- Column widths follow the photo ratios (3:4, 16:9, 3:4) so all three share one height and nobody in the wedding photo is cropped. -->
+      <div class="mt-12 grid grid-cols-1 md:grid-cols-[27fr_64fr_27fr] gap-4">
+        <img
+          src="/team/heidi-grandson-desk.jpg"
+          alt="Heidi Blondin with her grandson at her office desk"
+          class="w-full aspect-[3/4] object-cover"
+          width="1200"
+          height="1600"
+          loading="lazy"
+        />
+        <img
+          src="/team/heidi-family-wedding.jpg"
+          alt="Heidi Blondin with her family at her son Jack's wedding"
+          class="w-full aspect-[16/9] object-cover"
+          width="1600"
+          height="900"
+          loading="lazy"
+        />
+        <img
+          src="/team/heidi-painting.jpg"
+          alt="Heidi Blondin painting a forest scene at her easel"
+          class="w-full aspect-[3/4] object-cover"
+          width="1200"
+          height="1600"
+          loading="lazy"
+        />
+      </div>
 
     </div>
   </section>
