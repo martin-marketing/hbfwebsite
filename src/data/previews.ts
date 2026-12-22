@@ -19,18 +19,4 @@ export interface PreviewPost {
   published_at: string;
 }
 
-export const previews: PreviewPost[] = [
-  {
-    // New combined TFSA article. On launch it replaces taking-tfsa-limit and
-    // tax-free-savings-account, which get 301s to /tfsa-limit/.
-    slug: 'tfsa-limit',
-    title: 'TFSA Limit for 2027: $7,500, Plus Every Year Since 2009',
-    author: 'Heidi Blondin',
-    excerpt: 'The TFSA limit for 2027 is $7,500. Here is every year\'s limit since 2009, and how withdrawals add back to your room.',
-    category: 'Saving Money',
-    cover_image: '/wp-content/uploads/tfsa-limit.jpg',
-    tags: ['TFSA', 'limit', 'Savings', 'Financial Planning'],
-    meta_desc: 'The TFSA limit for 2027 is $7,500, bringing total room to $116,500 since 2009. See every year\'s TFSA limit and how withdrawals add back room.',
-    published_at: '2026-12-08T09:00:00-05:00',
-  },
-];
+export const previews: PreviewPost[] = [];
